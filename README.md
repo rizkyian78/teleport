@@ -3,6 +3,6 @@
 ## Run
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/rizkyian78/teleport.git
 cd smartload
 docker compose up --build
